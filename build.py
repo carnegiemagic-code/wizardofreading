@@ -36,7 +36,8 @@ SCHEMA = """<script type="application/ld+json">
  "makesOffer": [
   {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "The Marvelous Magical Stories Show", "serviceType": "School reading assembly"}},
   {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "The Seusstacular Reading Show", "serviceType": "Dr. Seuss reading assembly"}},
-  {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Library magic shows", "serviceType": "Library program"}}
+  {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Library magic shows", "serviceType": "Library program"}},
+  {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "The Magic Detective For Kids!", "serviceType": "Library program", "description": "Stories from magic history, with magic all the way through. Coming Summer 2027."}}
  ]
 }
 </script>"""
@@ -133,6 +134,31 @@ def show_cards(root, library=False):
 </div>"""
 
 
+def new_shows(root):
+    """Shows being introduced. Add another <article> here to announce another new show."""
+    return f"""
+<section class="new-shows" id="new">
+  <div class="wrap">
+    <article class="new-show">
+      <div class="new-art" role="img" aria-label="Dean on stage with vintage magic posters of Kellar, Thurston and Carter the Great"></div>
+      <div class="new-body">
+        <p class="kicker">New show! Coming Summer 2027</p>
+        <h2>The Magic Detective For Kids!</h2>
+        <p>Dean shares stories from the rich world of magic history, and does magic all the way through!</p>
+        <ul class="ticks">
+          <li>Learn about <strong>HOUDINI</strong></li>
+          <li>Find out about the real life magician who inspired the Wizard of Oz</li>
+          <li>Learn about the magician who saved an entire theater full of people from a fire</li>
+          <li>And much more...</li>
+        </ul>
+        <p class="now">NOW accepting dates!</p>
+        {cta(root, "Check Summer 2027 dates")}
+      </div>
+    </article>
+  </div>
+</section>"""
+
+
 def build():
     # ---------- HOME ----------
     r = ""
@@ -151,7 +177,7 @@ def build():
     <img class="hero-img" src="img/wizard-square.jpg" alt="Dean Alan, the Wizard of Reading, with books flying around him" width="400" height="400">
   </div>
 </section>
-
+{new_shows(r)}
 <section class="wrap prose">
   <h2>Welcome</h2>
   <p>Hi, I'm Dean Alan, the Wizard of Reading. I use magic as a teaching tool to bring out the magic found in every book.</p>
@@ -223,12 +249,13 @@ def build():
 
     # ---------- LIBRARIES ----------
     page("libraries/", "Library Magic Shows | The Wizard of Reading",
-         "Reading themed magic shows for libraries and family audiences.",
+         "Reading themed magic shows for libraries and family audiences. New for Summer 2027: The Magic Detective For Kids! Now accepting dates.",
          f"""
 <section class="wrap prose page-top">
   <h1>Library magic shows</h1>
   <p class="lead">Family shows filled with magic and story references, for children's programs, Library Week, Read Across America and summer reading.</p>
 </section>
+{new_shows(r)}
 <section class="band"><div class="wrap">
   {show_cards(r, library=True)}
 </div></section>
@@ -255,7 +282,7 @@ def build():
   <article class="season">
     <p class="month">Summer</p>
     <h3>A NEW show every summer</h3>
-    <p>A brand new show each year for your summer reading program, filled with magic and story references for family audiences. Ask about this summer's show.</p>
+    <p>A brand new show each year for your summer reading program, filled with magic and story references for family audiences. For Summer 2027: <a href="#new">The Magic Detective For Kids!</a></p>
   </article>
 </section>
 <section class="wrap prose">

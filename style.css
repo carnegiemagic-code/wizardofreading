@@ -105,3 +105,14 @@ h3 { font-size: 1.45rem; }
 .season h3 { font-size: 1.3rem; }
 .season p { margin: 0 0 .4em; }
 .month { text-transform: uppercase; letter-spacing: .08em; font-weight: 800; font-size: .85rem; color: var(--red-dark); }
+
+/* new show announcements */
+.new-shows { background: var(--ink); color: #fff; padding: 36px 0; }
+.new-show { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; align-items: center; }
+.new-art { aspect-ratio: 620 / 377; background: url("img/magic-detective.jpg") 56.6% 25.9% / 161.3% auto no-repeat; border: 4px solid var(--gold); border-radius: var(--radius); }
+.new-body h2 { margin-top: 0; color: #fff; }
+.new-body p { margin: 0 0 .6em; }
+.new-body .ticks li::before { color: var(--gold); }
+.now { font: 700 1.5rem "Fredoka", sans-serif; color: var(--gold); }
+#new { scroll-margin-top: 100px; }
+@media (max-width: 760px) { .new-show { grid-template-columns: 1fr; gap: 20px; } }
