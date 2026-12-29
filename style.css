@@ -119,3 +119,10 @@ h3 { font-size: 1.45rem; }
 .now { font: 700 1.5rem "Fredoka", sans-serif; color: var(--gold); }
 #new { scroll-margin-top: 100px; }
 @media (max-width: 760px) { .new-show { grid-template-columns: 1fr; gap: 20px; } }
+
+/* home page: two featured shows, each with its own link */
+.home-shows .show { display: flex; flex-direction: column; }
+.home-shows .show-art { aspect-ratio: 620 / 377; }
+.home-shows .show-art.detective { background: url("img/magic-detective.jpg") 56.6% 25.9% / 161.3% auto no-repeat; }
+.home-shows .show-body { flex: 1; display: flex; flex-direction: column; align-items: flex-start; }
+.home-shows .btn { margin-top: auto; }

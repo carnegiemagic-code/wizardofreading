@@ -190,7 +190,7 @@ def build():
     <img class="hero-img" src="img/wizard-square.jpg" alt="Dean Alan, the Wizard of Reading, with books flying around him" width="400" height="400">
   </div>
 </section>
-{new_shows(r)}
+
 <section class="wrap prose">
   <h2>Welcome</h2>
   <p>Hi, I'm Dean Alan, the Wizard of Reading. I use magic as a teaching tool to bring out the magic found in every book.</p>
@@ -201,9 +201,27 @@ def build():
 
 <section class="band">
   <div class="wrap">
-    <h2>Two reading shows</h2>
-    {show_cards(r)}
-    <p class="center"><a href="schools/">For schools</a> &nbsp;&middot;&nbsp; <a href="libraries/">For libraries</a></p>
+    <h2>Featured shows</h2>
+    <div class="shows home-shows">
+      <article class="show">
+        <div class="show-art right" role="img" aria-label="The Seusstacular Reading Show"></div>
+        <div class="show-body">
+          <h3>The Seusstacular Reading Show</h3>
+          <p class="when">Perfect for Read Across America Week, literacy nights and book fairs.</p>
+          <p>For over 25 years Dean has presented shows about the books and stories of Dr. Seuss, and they have been extremely popular. <em>The Cat in the Hat</em>, <em>Horton</em> and more, all brought to life with magic, laughter and pure Seussical energy. Others have tried to copy it. Go with the originator.</p>
+          <a class="btn" href="schools/">See the shows for schools</a>
+        </div>
+      </article>
+      <article class="show">
+        <div class="show-art detective" role="img" aria-label="Dean on stage with vintage magic posters of Kellar, Thurston and Carter the Great"></div>
+        <div class="show-body">
+          <h3>The Magic Detective For Kids!</h3>
+          <p class="when">New show! Coming Summer 2027. NOW accepting dates!</p>
+          <p>Dean shares stories from the rich world of magic history, and does magic all the way through! Learn about <strong>HOUDINI</strong>. Find out about the real life magician who inspired the Wizard of Oz. Learn about the magician who saved an entire theater full of people from a fire. And much more...</p>
+          <a class="btn" href="libraries/">See the shows for libraries</a>
+        </div>
+      </article>
+    </div>
   </div>
 </section>
 
