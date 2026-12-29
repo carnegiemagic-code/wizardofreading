@@ -110,6 +110,9 @@ h3 { font-size: 1.45rem; }
 .new-shows { background: var(--ink); color: #fff; padding: 36px 0; }
 .new-show { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; align-items: center; }
 .new-art { aspect-ratio: 620 / 377; background: url("img/magic-detective.jpg") 56.6% 25.9% / 161.3% auto no-repeat; border: 4px solid var(--gold); border-radius: var(--radius); }
+.new-art.library { background: url("img/library-show.jpg") 0% 0% / 120% auto no-repeat; }
+.new-show + .new-show { margin-top: 36px; padding-top: 36px; border-top: 2px solid #55566e; }
+@media (min-width: 761px) { .new-show.flip .new-art { order: 2; } }
 .new-body h2 { margin-top: 0; color: #fff; }
 .new-body p { margin: 0 0 .6em; }
 .new-body .ticks li::before { color: var(--gold); }

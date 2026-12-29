@@ -37,7 +37,8 @@ SCHEMA = """<script type="application/ld+json">
   {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "The Marvelous Magical Stories Show", "serviceType": "School reading assembly"}},
   {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "The Seusstacular Reading Show", "serviceType": "Dr. Seuss reading assembly"}},
   {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Library magic shows", "serviceType": "Library program"}},
-  {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "The Magic Detective For Kids!", "serviceType": "Library program", "description": "Stories from magic history, with magic all the way through. Coming Summer 2027."}}
+  {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "The Magic Detective For Kids!", "serviceType": "Library program", "description": "Stories from magic history, with magic all the way through. Coming Summer 2027."}},
+  {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "ABRACADAZZLE: Library Edition", "serviceType": "Library program", "description": "A fun magic show and a magical journey through books, with a huge emphasis on reading. Available Summer 2027."}}
  ]
 }
 </script>"""
@@ -155,6 +156,18 @@ def new_shows(root):
         {cta(root, "Check Summer 2027 dates")}
       </div>
     </article>
+    <article class="new-show flip">
+      <div class="new-art library" role="img" aria-label="Dean Alan performing at a library, with the audience's hands in the air"></div>
+      <div class="new-body">
+        <p class="kicker">New show! Available Summer 2027</p>
+        <h2>ABRACADAZZLE: Library Edition</h2>
+        <p>A fun magic show with everyone's favorite kidshow magician, Dean Alan!</p>
+        <p>He leads you on a magical journey through books, and shares fun stories and characters from his favorites.</p>
+        <p><strong>Great magic and a huge emphasis on reading!</strong></p>
+        <p class="now">NOW accepting dates!</p>
+        {cta(root, "Check Summer 2027 dates")}
+      </div>
+    </article>
   </div>
 </section>"""
 
@@ -249,7 +262,7 @@ def build():
 
     # ---------- LIBRARIES ----------
     page("libraries/", "Library Magic Shows | The Wizard of Reading",
-         "Reading themed magic shows for libraries and family audiences. New for Summer 2027: The Magic Detective For Kids! Now accepting dates.",
+         "Reading themed magic shows for libraries and family audiences. New for Summer 2027: The Magic Detective For Kids! and ABRACADAZZLE: Library Edition. Now accepting dates.",
          f"""
 <section class="wrap prose page-top">
   <h1>Library magic shows</h1>
@@ -282,7 +295,7 @@ def build():
   <article class="season">
     <p class="month">Summer</p>
     <h3>A NEW show every summer</h3>
-    <p>A brand new show each year for your summer reading program, filled with magic and story references for family audiences. For Summer 2027: <a href="#new">The Magic Detective For Kids!</a></p>
+    <p>A brand new show each year for your summer reading program, filled with magic and story references for family audiences. For Summer 2027, choose from two: <a href="#new">The Magic Detective For Kids!</a> or <a href="#new">ABRACADAZZLE</a>.</p>
   </article>
 </section>
 <section class="wrap prose">
